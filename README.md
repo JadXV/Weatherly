@@ -8,7 +8,7 @@ A sleek, modern weather app with real-time forecasts and beautiful visual effect
 
 <br>
 
-<video src="https://github.com/user-attachments/assets/c4d2ff0d-6256-42fb-99fd-892d78f73829" width="100%" autoplay loop muted></video>
+<video src="https://github.com/user-attachments/assets/8d58d8d2-f306-4bb2-aa17-19c9f4827722" width="100%" autoplay loop muted></video>
 
 </div>
 
